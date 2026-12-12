@@ -1,17 +1,17 @@
-# 🚗 AutoMarket Smart Pricing
+# AutoMarket Smart Pricing
 
 Aplikasi web berbasis **Streamlit** untuk memprediksi estimasi harga wajar mobil bekas secara *real-time* menggunakan model **XGBoost Regressor**. Proyek ini disusun sebagai bagian dari Tugas Besar mata kuliah Data Mining / Machine Learning (Part 3 — Implementasi & Deployment Model).
 
 ---
 
-## 👤 Identitas Mahasiswa
+## Identitas Mahasiswa
 - **Nama:** Muhammad Rafilham Aryadeca
 - **NPM:** 202343501407
 - **Kelas:** R7R
 
 ---
 
-## ✨ Fitur Utama
+## Fitur Utama
 1. **Prediksi Harga Wajar (USD & IDR):** Menghasilkan estimasi harga mobil bekas berdasarkan spesifikasi kendaraan, lengkap dengan konversi mata uang ke Rupiah (kurs dapat disesuaikan melalui *sidebar*).
 2. **Rentang Harga Wajar:** Menampilkan batas bawah dan batas atas estimasi harga berdasarkan tingkat kesalahan rata-rata model (**±18,61% MAPE**).
 3. **Feature Engineering Otomatis:** Menghitung usia kendaraan (`car_age`) dan rata-rata jarak tempuh per tahun (`milage_per_year`) secara otomatis dari input pengguna.
@@ -19,7 +19,7 @@ Aplikasi web berbasis **Streamlit** untuk memprediksi estimasi harga wajar mobil
 
 ---
 
-## 📊 Ringkasan Model Aktif
+## Ringkasan Model Aktif
 Berdasarkan hasil evaluasi pemodelan dari tahap sebelumnya, **XGBoost Regressor (Tuned)** dipilih sebagai model final karena memberikan performa terbaik dan berada pada kategori *Good Fit*:
 
 | Metrik | Nilai |
@@ -31,14 +31,15 @@ Berdasarkan hasil evaluasi pemodelan dari tahap sebelumnya, **XGBoost Regressor 
 
 ---
 
-## 🛠️ Teknologi yang Digunakan
+## Teknologi yang Digunakan
 - **Bahasa Pemrograman:** Python 3.11
 - **Framework Web:** Streamlit
 - **Machine Learning & Data:** XGBoost, Scikit-Learn (`1.6.1`), Pandas, NumPy, Joblib
+- **Dataset:** https://www.kaggle.com/datasets/taeefnajib/used-car-price-prediction-dataset
 
 ---
 
-## 📁 Struktur Proyek
+## Struktur Proyek
 ```text
 TugasBesar_MachineLearning_AutoMarket/
 ├── app.py                        # Source code utama aplikasi Streamlit
@@ -50,7 +51,7 @@ TugasBesar_MachineLearning_AutoMarket/
 
 ---
 
-## 🚀 Cara Menjalankan Secara Lokal
+## Cara Menjalankan Secara Lokal
 
 Disarankan menggunakan *environment* **Python 3.11** (misalnya melalui Conda) agar versi `scikit-learn` dan dependensi lainnya kompatibel dengan file model `.pkl`.
 
